@@ -30,7 +30,7 @@
 | 原始目录 | `C&C++/68DetermineBinaryTreeSimilar` |
 | 早期聚合仓库 | [`C-CPP-Demo`](https://github.com/YuZhangWang/C-CPP-Demo) |
 | 独立仓库 | [`CppDetermineBinaryTreeSimilar`](https://github.com/YuZhangWang/CppDetermineBinaryTreeSimilar) |
-| 配套博客 | [Determine Binary Tree Similar](https://yuzhang.wang/project-cpp-determine-binary-tree-similar/) |
+| 配套博客 | [Determine Binary Tree Similar](https://yuzhang.wang/192-cpp-determine-binary-tree-similar/) |
 
 ## 目录结构
 
@@ -137,7 +137,7 @@ void BinaryTree::Create(BinaryTreeNode*& T)
 
 ## 相关文章
 
-- 博客文章：[Determine Binary Tree Similar](https://yuzhang.wang/project-cpp-determine-binary-tree-similar/)
+- 博客文章：[Determine Binary Tree Similar](https://yuzhang.wang/192-cpp-determine-binary-tree-similar/)
 - GitHub 仓库：[CppDetermineBinaryTreeSimilar](https://github.com/YuZhangWang/CppDetermineBinaryTreeSimilar)
 - 项目总览：[YuZhangWang 的项目档案](https://yuzhang.wang/project/)
 
